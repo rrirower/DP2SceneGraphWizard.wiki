@@ -1,2 +1,3 @@
 * [Introduction](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Introduction)
-* [Download template step](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Download-template-step)
+* [Download template](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Download-template-step)
+* [Generate manifest](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Generate-manifest-step)
