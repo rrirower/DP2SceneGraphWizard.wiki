@@ -5,3 +5,5 @@ This tool will assist you in converting your Direct Publisher channel to a [Scen
 The Welcome page starts the process.  Make sure you have the resources that are listed on the Welcome page before proceeding.  When ready, click the Next button, or, click "browse" and load a "settings" file that contains previously saved field values from a prior wizard execution.
 
 The wizard defaults to saving the value of the fields you enter in each step.  If you've elected to save field values, you can click the "browse" link and navigate to the settings file to pre-load field values so that you do not have to re-enter them.
+
+Click the "?" button on the bottom right to learn more about this software.
