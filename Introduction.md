@@ -3,3 +3,5 @@ This tool will assist you in converting your Direct Publisher channel to a [Scen
 ![Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/8700af7d-ff5a-4bbd-ae14-4a7c4a291d67)
 
 The Welcome page starts the process.  Make sure you have the resources that are listed on the Welcome page before proceeding.  When ready, click the Next button, or, click "browse" and load a "settings" file that contains previously saved field values from a prior wizard execution.
+
+The wizard defaults to saving the value of the fields you enter in each step.  If you've elected to save field values, you can click the "browse" link and navigate to the settings file to pre-load field values so that you do not have to re-enter them.
