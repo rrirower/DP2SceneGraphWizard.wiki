@@ -3,4 +3,4 @@
 * [Generate manifest](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Generate-manifest-step)
 * [Add channel images](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Add-channel-images)
 * [Review](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Review)
-* Next steps
+* [Next steps](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Next-steps)
