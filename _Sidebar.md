@@ -3,6 +3,7 @@
 * [Generate manifest](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Generate-manifest-step)
 * [Roku Ad Framework (RAF)](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Ad-Server-Url)
 * [Roku Subscriptions](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Roku-Subscriptions)
+* * [Subscription Channel Requirements](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Subscription-Channel-Requirements)
 * [Add channel images](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Add-channel-images)
 * [Review](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Review)
 * [Next steps](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Next-steps)
