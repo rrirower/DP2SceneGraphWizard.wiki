@@ -1,5 +1,6 @@
 
-![Capture3](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/d657d92c-305f-4fbb-9579-5cb54b7f3031)
+![Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/4c5e36be-ad8b-49b8-b9ac-4fd2b1e0f40e)
+
 
 
 The Add channel images step requests the artwork images for your channel.  You must provide:
