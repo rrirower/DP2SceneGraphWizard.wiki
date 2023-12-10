@@ -1,5 +1,6 @@
 
-![Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/3641e531-0aeb-462e-962c-8458953855cf)
+![Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/27c9a82d-05ec-4a6a-ba7d-b568b3e857b8)
+
 
 The Generate manifest step will collect the values you enter to build a channel manifest file.  You must enter:
 
@@ -10,7 +11,7 @@ The Generate manifest step will collect the values you enter to build a channel 
 * The background color of the screens in your channel.
 * The video resolutions your channel content supports.
 * If you are planning to monetize your channel with RAF, you must set this switch.
-* If you are planning to offer subscriptions for your channel, you must set this switch.  (not currently implemented).
+* If you are planning to offer subscriptions for your channel, you must set this switch.
 
 Additional optional settings are available to control the UI of your channel.  The bottom of your manifest file contains the following settings:
 
