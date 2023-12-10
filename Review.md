@@ -1,5 +1,6 @@
 
-![Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/94a8fb14-e6a2-4458-bed5-58e2254aa7ea)
+![Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/6eea062d-2c3d-4139-ae7a-dc2b22b51888)
+
 
 
 The review step is shown to collect the field values you supplied.  Review each value and click Finish.  The wizard will collect your responses and save a "zip" file on your desktop that can be used to sideload your channel.
