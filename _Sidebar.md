@@ -7,3 +7,4 @@
 * [Add channel images](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Add-channel-images)
 * [Review](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Review)
 * [Next steps](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Next-steps)
+* * [How to: Change the text color scheme](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Change-the-text-color-scheme)
