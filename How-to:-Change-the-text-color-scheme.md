@@ -1,0 +1,3 @@
+The text color, font, and size on the Grid, Details, Episodes, and Seasons screens can be modified by adding your fonts, or, updating the installed fonts in the `fonts` folder.  The `fontsupport.brs` file in the `source` folder lists the available fonts and their attributes.  You can modify or add new fonts to this file.  These fonts are typically used with `MutliStyleLabel` controls.
+
+## You are responsible for any changes made to the fonts and the source.
