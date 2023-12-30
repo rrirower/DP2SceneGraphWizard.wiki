@@ -1,0 +1,3 @@
+The text colors used on the Grid, Details, Episodes, and Seasons screens are controlled by font files installed in the `fonts` folder.  You can change the color, size, and font of the text by modifying or adding additional font files.  The `fontsupport.brs` file in the `source` folder defines the available fonts to use and their attributes.
+
+**You are responsible for any changes you make to the font code and files.**
