@@ -1,0 +1,1 @@
+Content voting adds a "Like/Dislike" button to the Details screen.  Clicking the button will allow the viewer to cast a "Like" or "Dislike" vote for your content.
