@@ -1,5 +1,7 @@
 Content voting adds a "Like/Dislike" button to the Details screen.  Clicking the button will allow the viewer to cast a "Like" or "Dislike" vote for your content. The vote is sent to your back-end server via a Rest API call so that you can record viewer feedback.  The vote is also saved in the local registry in the section titled 'ContentVotingDB'.
 
+Content voting is also available from the Episodes screens by clicking the options button ('*').  The vote is recorded for the selected Episode.
+
 To take advantage of this feature, 
 
 1. Enable the [CONTENT_VOTING](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Custom-Manifest-Attributes) manifest attribute.
