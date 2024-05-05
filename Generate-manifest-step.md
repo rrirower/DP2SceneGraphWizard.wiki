@@ -1,5 +1,6 @@
 
-![Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/27c9a82d-05ec-4a6a-ba7d-b568b3e857b8)
+![Manifest form](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/c370df6d-6d2d-40d7-8d10-d7928e22b17c)
+
 
 
 The Generate manifest step will collect the values you enter to build a channel manifest file.  You must enter:
