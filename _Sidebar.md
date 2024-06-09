@@ -5,6 +5,7 @@
 * * [How to: Change the text color scheme](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Change-the-text-color-scheme)
 * * [How to: Enable intra-channel search](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Enable-intra%E2%80%90channel-Search)
 * * [How to: Support Content Voting](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Support-Content-Voting)
+* * [How to: Print debug messages](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-print-debug-messages.)
 * [Roku Ad Framework (RAF)](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Ad-Server-Url)
 * [Roku Subscriptions](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Roku-Subscriptions)
 * * [Subscription Channel Requirements](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Subscription-Channel-Requirements)
