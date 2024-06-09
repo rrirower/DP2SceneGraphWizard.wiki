@@ -1,5 +1,5 @@
 
-![Manifest form](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/c370df6d-6d2d-40d7-8d10-d7928e22b17c)
+![Manifest Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/6154bc78-3183-4985-9f15-45e831c51b63)
 
 
 
@@ -13,3 +13,4 @@ The Generate manifest step will collect the values you enter to build a channel 
 * The video resolutions your channel content supports.
 * If you are planning to monetize your channel with RAF, you must set this switch.
 * If you are planning to offer subscriptions for your channel, you must set this switch.
+* [Roku voice](https://developer.roku.com/en-gb/docs/developer-program/media-playback/voice-controls/transport-controls.md) can be enabled for your channel by enabling the 'Voice' switch.  A form will display that requires the fast forward and rewind times for your channel.
