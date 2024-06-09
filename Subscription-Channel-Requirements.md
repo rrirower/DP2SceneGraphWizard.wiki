@@ -15,8 +15,14 @@ The following section details the changes you need to make to implement a Subscr
 DO NOT USE THE SAMPLE FUNCTIONS AS IS.  THEY ARE NOT MEANT TO SUBSTITUTE FOR YOUR SUBSCRIPTION SERVER.  YOU WILL NEED TO IMPLEMENT YOUR OWN API FUNCTIONS WITH THE NAMES LISTED BELOW.
 
 ### Follow these steps:
- 
-* Edit the _SubscriptionServerApiTask.brs_ file.  At the top, you will see an array called 'm.SubscriptionServerResources'.  The array consists of 6 Rest API endpoints that you will need to define in your Subscription Server.  All API calls must return a JSON response.  The required endpoints are:
+
+* Navigate to the `\components\ServerResources` folder.  Edit the `resources.json` file to add URL endpoints for your server resources.  You need to add the API endpoint URL for each entry in the "subscriptions" end points array.  All API calls must return a JSON response. 
+
+* Failure to update the `resources.json` file with your endpoint URLs will result in code failure or crashes. 
+
+* DO NOT use the following sample endpoints as is.  They were used for testing only.
+
+### The required endpoints are:
 
 1. Name:  _validate-token_ - Passes an access token that has been stored in the Roku device registry to your Subscription server.  A match indicates that the user is entitled to view the content.  Set the 'accessToken' field in the JSON response to a new 'refresh' unique token if the tokens match.  Otherwise, set the field to an empty string.
 
