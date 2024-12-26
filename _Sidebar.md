@@ -16,3 +16,4 @@
 * * [Welcome](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Help-%E2%80%90-Welcome)
 * * [Download template](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Help-%E2%80%90-Download-template)
 * * [Generate Manifest](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Help-%E2%80%90-Generate-Manifest)
+* * [Add channel images](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Help-%E2%80%90-Add-channel-images)
