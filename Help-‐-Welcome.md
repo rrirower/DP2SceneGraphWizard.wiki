@@ -1,0 +1,3 @@
+Be sure you have all of the assets you'll need to complete the Wizard steps.  If you've previously saved a `settings` file, you can reload it so that you don't have to reenter all of your previous Wizard field values by clicking the `Browse` link.  For more info on converting to a ScenGraph framework, click the link at the bottom.
+
+If you'd like to donate to this project, click the `info` button on the bottom left.
