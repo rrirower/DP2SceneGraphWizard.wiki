@@ -12,5 +12,5 @@
 * [Add channel images](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Add-channel-images)
 * [Review](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Review)
 * [Next steps](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Next-steps)
-
-* [Help - Welcome](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Help-%E2%80%90-Welcome)
+* [Help]
+* * [Welcome](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Help-%E2%80%90-Welcome)
