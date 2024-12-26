@@ -14,3 +14,4 @@
 * [Next steps](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Next-steps)
 * Help
 * * [Welcome](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Help-%E2%80%90-Welcome)
+* * [Download template](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Download-template)
