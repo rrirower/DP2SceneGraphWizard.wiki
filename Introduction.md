@@ -1,6 +1,6 @@
 This tool will assist you in converting your Direct Publisher channel to a [SceneGraph](https://blog.roku.com/developer/scenegraph-tutorial) channel using your JSON feed file.  The software will step through the requirements to define your converted channel.  Each step will require input from you to complete the step and move on to the next.
 
-![Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/92ca00a4-c34a-4267-ae84-a70b04453ce2)
+![Welcome Screenshot 2024-12-27 161612](https://github.com/user-attachments/assets/b7a9a5e3-62ee-485f-92df-175ec75f2433)
 
 
 
