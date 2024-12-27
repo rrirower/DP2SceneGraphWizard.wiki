@@ -1,5 +1,6 @@
 
-![Images Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/d8bca1ae-7120-4f31-bacf-889b42fdf0d7)
+![Images Screenshot 2024-12-27 161145](https://github.com/user-attachments/assets/f3870d4f-7d56-4151-8b80-4705ca2ecdea)
+
 
 
 
