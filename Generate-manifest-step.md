@@ -1,5 +1,6 @@
 
-![Manifest Capture](https://github.com/rrirower/DP2SceneGraphWizard/assets/34550407/6154bc78-3183-4985-9f15-45e831c51b63)
+![Manifest Screenshot 2024-12-27 160919](https://github.com/user-attachments/assets/f9433346-cc93-4226-aa7a-eb986f4d0e90)
+
 
 
 
