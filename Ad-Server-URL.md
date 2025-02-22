@@ -5,6 +5,6 @@
 If you've decided to monetize your channel with RAF, you'll need to provide an Ad Server URL.  The above form is used to collect that URL.  Type or paste your ad server URL and click OK.
 
 Notes: 
-* The wizard implements [Client-side ad stitching](https://developer.roku.com/en-gb/docs/developer-program/advertising/csas.md) to provide ads for your content.
+* The wizard integrates your ads with your video content by processing the defined `adBreaks` within your feed file.
 * If you don't have an ad server, you'll need to contact Roku for assistance.
 * To change your ad server URL, return to this form and update the URL.
