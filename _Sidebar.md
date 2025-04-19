@@ -3,7 +3,7 @@
 * [Generate manifest](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Generate-manifest-step)
 * * [Custom manifest attributes](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Custom-Manifest-Attributes)
 * * [How to: Change the text color scheme](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Change-the-text-color-scheme)
-* * [How to: Change the Main Menu items](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Change-the-Main-Menu-items)
+* * [How to: Change the Main Menu items](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Change-the-Main-Menu-items.)
 * * [How to: Enable intra-channel search](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Enable-intra%E2%80%90channel-Search)
 * * [How to: Support Content Voting](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Support-Content-Voting)
 * * [How to: Print debug messages](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-print-debug-messages.)
