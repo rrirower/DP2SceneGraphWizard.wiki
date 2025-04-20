@@ -15,6 +15,7 @@ Additional optional settings are available to customize the UI of your channel. 
 * `CONTINUE_WATCHING` - Add a new first row to the Grid that shows all content that can be resumed. Set the value to true to show the row.  Comment out, or, set the value to false to hide.
 * `CONTENT_VOTING` - Adds a new button to the Details screen that allows the viewer to cast a 'vote' (Like/Dislike) for video content.  Set the value to true to show the button.  Comment out, or, set the value to false to hide.  Please see [How to: Support Content Voting](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Support-Content-Voting) for more info.
 * `WATCHED_INDICATOR` - Display a green bar to show content that has been completed.
+* `WATCHLIST` - Adds a new screen to the channel that shows content that has been saved to a watchlist.
 * `SHOW_DETAILS_THUMBNAIL` - Shows the content thumbnail image on the Details page.  Set the value to true to show the thumbnail.  Comment out, or, set the value to false to hide.
 * `ENABLE_ROKU_VOICE` - Enable to use the remote for voice commands.
 * `FAST_FORWARD` - The number of seconds to fast forward when using voice command.
