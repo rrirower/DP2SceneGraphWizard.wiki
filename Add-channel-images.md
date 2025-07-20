@@ -1,7 +1,5 @@
 
-![Images Screenshot 2024-12-27 161145](https://github.com/user-attachments/assets/f3870d4f-7d56-4151-8b80-4705ca2ecdea)
-
-
+<img width="816" height="496" alt="Screenshot images" src="https://github.com/user-attachments/assets/735cfb1a-1a02-4db6-9568-b9bfa0ac1abd" />
 
 
 The Add channel images step requests the artwork images for your channel.  You must provide:
@@ -9,5 +7,4 @@ The Add channel images step requests the artwork images for your channel.  You m
 * The image that represents your channel.
 * A 1280 x 720 splash screen to be used when your channel starts.
 * A 1920 x 1080 splash screen to be used when your channel starts.
-* Optionally, an image that is used at the top of each screen in your channel.
-* Optionally, an image that is used as a background image in your channel.
+* A scaling method to be used for Poster images in your channel.
