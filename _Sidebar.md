@@ -8,10 +8,10 @@
 * * [How to: Support Content Voting](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-Support-Content-Voting)
 * * [How to: Print debug messages](https://github.com/rrirower/DP2SceneGraphWizard/wiki/How-to:-print-debug-messages.)
 * [Roku Ad Framework (RAF)](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Ad-Server-Url)
-* [Roku Subscriptions](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Roku-Subscriptions)
-* * [Subscription Channel Requirements](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Subscription-Channel-Requirements)
 * [Add channel images](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Add-channel-images)
 * [Add API calls](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Add-API-calls.)
+* * [Roku Subscriptions](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Roku-Subscriptions)
+* * * [Subscription Channel Requirements](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Subscription-Channel-Requirements)
 * [Review](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Review)
 * [Next steps](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Next-steps)
 * Help
