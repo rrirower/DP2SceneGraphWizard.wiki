@@ -1,4 +1,4 @@
-Using a backend (BE) server, you can persist the Roku device registry across a user account.  This means that a user can begin watching your content on one device, and continue on another.  The channel does this by saving and retrieving the user's Roku registry to your BE server.##  To accomplish this, you need to define REST API functions in your BE server.
+Using a backend (BE) server, you can persist the Roku device registry across a user account.  This means that a user can begin watching your content on one device, and continue on another.  The channel does this by saving and retrieving the user's Roku registry to your BE server.  To accomplish this, you need to define REST API functions in your BE server.
 
 ## Functions you must implement:
 
