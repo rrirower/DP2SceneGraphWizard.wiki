@@ -10,6 +10,7 @@
 * [Roku Ad Framework (RAF)](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Ad-Server-Url)
 * [Add channel images](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Add-channel-images)
 * [Add API calls](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Add-API-calls.)
+* * [Roku Registry Persistence](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Roku-Registry-Persistence)
 * * [Roku Subscriptions](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Roku-Subscriptions)
 * * * [Subscription Channel Requirements](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Subscription-Channel-Requirements)
 * [Review](https://github.com/rrirower/DP2SceneGraphWizard/wiki/Review)
