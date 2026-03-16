@@ -2,6 +2,7 @@ Additional optional settings are available to customize the UI of your channel. 
 
 * `TITLE` - The title of your channel.
 * `FEED_URL` - The URL of your feed file.
+* `INDEX_URL` - The URL of your index file created from the Custom Attributes screen.  See below for more info.
 * `REQUIRE_SUBSCRIPTIONS` - Enable this to support channel subscriptions.
 * `USE_RAF` - Enable this to run ads on your channel.  (see AD_SERVER below).
 * `WEB_API_KEY` - Your Web API key.
@@ -21,4 +22,10 @@ Additional optional settings are available to customize the UI of your channel. 
 * `FAST_FORWARD` - The number of seconds to fast forward when using voice command.
 * `REWIND_BACK` - The number of seconds to rewind back when using voice command.
 
-To enable any of these optional settings, use the Wizard to generate your manifest file, or, uncomment the setting in the manifest and re-zip your channel package.
+## Generate a search index for your channel:
+
+The intra channel Search function uses a channel index to find content.  You have the option to allow the channel code to build the channel index when the channel is loaded, or, create it and preload it when the channel starts.  Creating and preloading a channel index may result in improved performance at startup since the channel code does not need to build the index as part of the startup code.  Follow these steps to create a channel index.
+
+1. Click the `...` button next to the channel feed text box.
+<img width="472" height="95" alt="Create index button" src="https://github.com/user-attachments/assets/e697c34b-f88b-4fb9-af9f-5ce183a9e3a3" />
+
