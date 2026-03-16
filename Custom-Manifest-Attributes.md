@@ -26,6 +26,19 @@ Additional optional settings are available to customize the UI of your channel. 
 
 The intra channel Search function uses a channel index to find content.  You have the option to allow the channel code to build the channel index when the channel is loaded, or, create it and preload it when the channel starts.  Creating and preloading a channel index may result in improved performance at startup since the channel code does not need to build the index as part of the startup code.  Follow these steps to create a channel index.
 
-1. Click the `...` button next to the channel feed text box.
+Click the `...` button next to the channel feed text box.
+
 <img width="472" height="95" alt="Create index button" src="https://github.com/user-attachments/assets/e697c34b-f88b-4fb9-af9f-5ce183a9e3a3" />
+
+The Create a Feed index screen will display.
+
+<img width="547" height="272" alt="Create index form" src="https://github.com/user-attachments/assets/f20d87b8-9e5b-4f1d-aa2b-48e61ffee1d8" />
+
+Enter the absolute path to your feed file from your hard drive.  Optionally, you can use the blue folder button to the right to navigate to it and select it.  Once you've selected your feed file, click the `Generate` button to generate a search index for your feed file.  The index will be created in the same folder as your feed file with the format:
+
+`'feed file'_index.json`
+
+The number of indexed content items will appear in the box above the generate button.  Click the `Ok` button to close the screen.
+
+Next, you must upload the newly created index file to your server in the same folder as your feed file.
 
