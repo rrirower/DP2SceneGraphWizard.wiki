@@ -17,3 +17,4 @@ To include a font in your Theme file, make sure it is checked above.  To remove 
 When finished, click the `Save my fonts` button.
 
 ## NOTE:  Font files are limited to .otf and .ttf file types.
+## NOTE:  Your font library is located at `\Documents\DP2SceneGraphWizard\Font library`.
