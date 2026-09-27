@@ -18,6 +18,7 @@ Additional optional settings are available to customize the UI of your channel. 
 * `WATCHED_INDICATOR` - Display a green bar to show content that has been completed.
 * `WATCHLIST` - Adds a new screen to the channel that shows content that has been saved to a watchlist.
 * `SHOW_DETAILS_THUMBNAIL` - Shows the content thumbnail image on the Details page.  Set the value to true to show the thumbnail.  Comment out, or, set the value to false to hide.
+* `SHOW_SKIP_INTRO` - Enable to show a Skip Intro button on the Video screen at the start of playback.  Set the number of seconds to skip forward on a button click, and, the number of seconds to wait to dismiss the button if it is not clicked.
 * `ENABLE_ROKU_VOICE` - Enable to use the remote for voice commands.
 * `FAST_FORWARD` - The number of seconds to fast forward when using voice command.
 * `REWIND_BACK` - The number of seconds to rewind back when using voice command.
